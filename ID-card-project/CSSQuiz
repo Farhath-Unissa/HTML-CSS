@@ -1,0 +1,123 @@
+//*            CSS Quiz – Selectors, Box Model, Display, Position & Centering
+
+//                      LOW LEVEL (Basics)
+1. Which CSS selector is used to select all <p> elements?
+ a) .p
+ b) #p
+ c) p
+ d) *p
+
+//              option c) p
+
+2. Which selector is used to select an element with class name box?
+a) #box
+ b) .box
+ c) box
+ d) *box
+
+ //            option b) .box
+
+3. Which part of the CSS box model is inside the border?
+a) Margin
+ b) Padding
+ c) Content
+ d) Outline
+
+//            option c)Content
+
+4. Which display value makes an element start on a new line?
+a) inline
+ b) inline-block
+ c) block
+ d) none
+
+//           option c)block
+
+5. What is the default position value of an HTML element?
+a) absolute
+ b) relative
+ c) fixed
+ d) static
+
+//          option d) static
+
+ //                         MEDIUM LEVEL (Understanding)
+6. Which selector selects all <span> elements inside a <div>?
+a) div + span
+ b) div > span
+ c) div span
+ d) span div
+
+//           option c) div span
+
+7. Which property creates space outside the border?
+a) padding
+ b) margin
+ c) border
+ d) content
+
+//           option b) margin
+
+8. Which display value allows setting width and height but stays inline?
+a) inline
+ b) block
+ c) none
+ d) inline-block
+
+//           option d) inline-block
+
+9. Which position value positions an element relative to the viewport?
+a) static
+ b) relative
+ c) absolute
+ d) fixed
+
+//            option d) fixed
+
+10. Which property controls which element appears on top?
+a) display
+ b) position
+ c) z-index
+ d) overflow
+
+//           option c) z-index
+
+//                           HIGH LEVEL (Logic & Application)
+11. Will z-index work on a position: static element?
+ a) Yes
+ b) No
+
+//            option b)No
+
+12. How can you center a block element horizontally?
+ a) text-align: center
+ b) margin: auto
+ c) position: absolute
+ d) display: inline
+
+//            option b) margin: auto
+
+13. Which is the best modern way to center content both horizontally and vertically?
+a) position absolute + transform
+ b) text-align center
+ c) flexbox
+ d) float
+
+//           option c) flexbox
+
+14. What happens if two elements have the same z-index?
+a) Smaller element appears on top
+ b) First element appears on top
+ c) Last element in HTML appears on top
+ d) Both overlap equally
+
+//     option c)Last element in HTML appears on top
+
+15. An absolutely positioned element is positioned relative to:
+a) viewport
+ b) body
+ c) nearest positioned ancestor
+ d) html tag
+
+//           option c)nearest positioned ancestor
+*/

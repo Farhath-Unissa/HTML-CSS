@@ -1,0 +1,122 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:black;
+    }
+    
+    
+    /* center card */
+    .container{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    font-family:'Times New Roman', Times, serif;
+    }
+    
+    
+    /* main card */
+    .card{
+    width:400px;
+    background:white;
+    border-radius:20px;
+    
+    /* box shadow */
+    box-shadow:0 10px 30px rgba(0,0,0,0.7);
+    
+    overflow:hidden;
+    text-align:center;
+    }
+    
+    
+    /* top blue section */
+    .top{
+    background:#0b3558;
+    color:white;
+    padding:25px 10px 60px 10px;
+    }
+    
+    
+    /* logo */
+    .logo{
+    width:90px;
+    margin-bottom:5px;
+    }
+    
+    
+    /* profile photo */
+    .profile{
+    margin-top:-50px;
+    }
+    
+    
+    .profile img{
+    width:110px;
+    height:110px;
+    
+    border-radius:50%;
+    
+    border:6px solid white;
+    
+    /* photo shadow */
+    box-shadow:0 5px 15px gray;
+    }
+    
+    
+    /* student info */
+    .info{
+    padding:20px;
+    }
+    
+    
+    h2{
+    margin:10px 0 5px 0;
+    }
+    
+    
+    .college{
+    color:gray;
+    margin-bottom:15px;
+    }
+    
+    
+    /* id number box */
+    .idno{
+    background:#0b3558;
+    color:white;
+    
+    padding:10px;
+    
+    border-radius:10px;
+    
+    width:170px;
+    
+    margin:15px auto;
+    
+    font-weight:bold;
+    }
+    
+    
+    /* barcode style */
+    .barcode{
+    width: 60px;
+    height: 32px;
+    
+    margin: 18px;
+    
+    background:repeating-linear-gradient(
+    90deg,
+    black,
+    black 4px,
+    white 4px,
+    white 8px
+    );
+    }
+    
+    
+    /* bottom text */
+    .issue{
+    font-size:12px;
+    color:gray;
+    }
